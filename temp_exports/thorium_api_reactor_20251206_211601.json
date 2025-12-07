@@ -1,0 +1,73 @@
+{
+  "status": "success",
+  "timestamp": "2025-12-06T21:16:01.456149",
+  "export_type": "reactor",
+  "data": {
+    "metrics": {
+      "Total Energy Output": {
+        "value": 153000.0,
+        "unit": "GWh",
+        "description": "Total energy produced over reactor lifetime"
+      },
+      "Yearly Output": {
+        "value": 7650.0,
+        "unit": "GWh/year",
+        "description": "Annual energy production"
+      },
+      "CO\u2082 Saved": {
+        "value": 61200.0,
+        "unit": "tons",
+        "description": "CO\u2082 emissions avoided"
+      },
+      "Reactor Efficiency": {
+        "value": 45,
+        "unit": "%",
+        "description": "Reactor thermal efficiency"
+      },
+      "Fuel Utilization": {
+        "value": 38.25,
+        "unit": "%",
+        "description": "Fuel utilization rate"
+      },
+      "Cost per MWh": {
+        "value": 85.0,
+        "unit": "\u20b9/MWh",
+        "description": "Estimated cost per megawatt-hour"
+      }
+    },
+    "parameters": {
+      "fuel_input": 20,
+      "efficiency": 45,
+      "run_time": 20,
+      "capacity_factor": 85,
+      "cooling_system": "Molten Salt",
+      "reactor_type": "Molten Salt"
+    },
+    "results": {
+      "yearly_output": 7649.999999999999,
+      "total_output": 152999.99999999997,
+      "co2_saved": 61199.99999999999,
+      "fuel_utilization": 0.3825,
+      "cost_per_mwh": 85.0
+    },
+    "insights": [
+      "Thorium reactor with 45% efficiency provides clean, abundant energy for India",
+      "High efficiency (45%) leads to better resource utilization",
+      "Significant CO\u2082 reduction (61200.0 tons) compared to fossil fuels",
+      "Estimated cost of \u20b985.0 per MWh makes it economically competitive"
+    ],
+    "chart_data": {},
+    "detailed_data": {
+      "Fuel Input (tons)": 20,
+      "Reactor Type": "Molten Salt",
+      "Cooling System": "Molten Salt",
+      "Operational Years": 20,
+      "Capacity Factor": 85
+    }
+  },
+  "metadata": {
+    "generated_by": "Thorium GenAI",
+    "version": "1.0",
+    "user_id": 1
+  }
+}
